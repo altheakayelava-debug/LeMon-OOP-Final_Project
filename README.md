@@ -8,12 +8,22 @@ The project aims to deliver a short adventure that can be completed in a single 
 
 ### Intended Player Activities
 
-- 🗺️ Explore the labyrinth through point-and-click movement.
+- 🗺️ Explore the labyrinth by choosing where you want to go.
 - 💬 Experience the story through dialogue, character sprites, and scene backgrounds.
 - ⚔️ Battle monsters using LEMon with different stats, types, and moves.
 - 🧩 Solve puzzles to progress through the labyrinth.
 - 🎒 Manage a party of LEMon and an inventory of items.
 - 💾 Save progress at designated safe locations and continue later.
+
+## ‧₊˚ ┊ Inspiration of the Story
+
+The story of this game is heavily inspired by “Finding the World That Doesn’t Exist” by Wifies, particularly its concept of a cognitive hazard—the idea that seeing or discovering something that should not be perceived can gradually corrupt or affect the mind of the person who encounters it.
+
+One of the main inspirations for our story is the Yellow King, who serves as the primary antagonist of our game. While Wifies' story presents the Yellow King as a god-like entity, our interpretation changes this concept by portraying the Yellow King as a powerful and mysterious king. Despite this difference, the character retains the idea of being an overwhelming and dangerous presence whose existence is connected to the darker mysteries of the story.
+
+Another major inspiration is the crossroads decision, particularly the warning of “At the crossroads, don't turn left.” This concept influenced the way our story approaches mysterious choices and warnings. The idea that a seemingly simple decision can lead a person toward something they were never meant to encounter contributes to the sense of tension and uncertainty throughout the game.
+
+Overall, Finding the World That Doesn't Exist served as a major creative influence on the game's story, especially in its use of psychological corruption, the mysterious Yellow King, and the significance of the crossroads. However, our game develops these ideas into its own narrative, with its own interpretation of the Yellow King, setting, events, and story progression.
 
 ## ‧₊˚ ┊ Project Objectives
 
@@ -37,11 +47,10 @@ The project aims to:
 
 | Feature | Description |
 | --- | --- |
-| Point-and-Click Movement | Navigate the map by clicking on locations. |
+| Exploration | Navigate the map by choosing where you want to go. |
 | Visual Novel Storytelling | Follow the narrative through dialogue, character sprites, and backgrounds. |
 | Interactive Dialogue | Choose responses in selected conversations to influence the story experience. |
-| Turn-Based Battles | Choose moves, fight opponents, and earn experience and items after victories. |
-| Level-Up System | Strengthen LEMon by earning experience through battles. |
+| Turn-Based Battles | Choose moves, fight opponents, and earn items after victories. |
 | Type System | Use type strengths, weaknesses, and effectiveness when planning attacks. |
 | Inventory System | Store and organize items, key items, and LEMon, and use battle items during combat. |
 | Labyrinth Puzzles | Progress through lever puzzles, memory challenges, locked doors, and a maze. |
@@ -89,7 +98,7 @@ The proposal identifies the following core classes. Names and methods below desc
 | Class | Purpose | Main Attributes | Main Methods |
 | --- | --- | --- | --- |
 | `Player` | Represents the player character and their resources. | `name`, `party`, `bag` | `move()`, `useItem()`, `viewLEMon()` |
-| `LeMon` | Represents a monster and its combat data. | `HP`, `name`, `type`, `level`, `moves` | `attack()`, `takeDamage()`, `levelUp()` |
+| `LeMon` | Represents a monster and its combat data. | `HP`, `name`, `type`, `moves` | `attack()`, `takeDamage()` |
 | `Item` | Provides the parent class for usable items. | `name`, `description` | `use()` |
 | `Battle` | Manages combat turns and determines the winner. | `playerLEMon`, `opponentLeMon`, `turn` | `startBattle()`, `executeTurn()`, `checkWinner()` |
 
@@ -97,7 +106,7 @@ The proposal identifies the following core classes. Names and methods below desc
 
 ### 📦 Classes and Objects
 
-Classes define game elements such as the player, monsters, items, and battles. Individual objects hold their own state, such as a particular LEMon's name, health, type, and level.
+Classes define game elements such as the player, monsters, items, and battles. Individual objects hold their own state, such as a particular LEMon's name, health, and type.
 
 ### 🔒 Encapsulation
 
@@ -117,7 +126,7 @@ Abstract classes and methods are intended to expose actions such as attacks whil
 
 ### 🛠️ Additional Java Concepts
 
-- **Methods:** Organize actions such as attacking, receiving damage, and leveling up.
+- **Methods:** Organize actions such as attacking and receiving damage.
 - **Exception handling:** Handle invalid actions, missing files, and other runtime errors without abruptly ending the game.
 - **Collections:** Use structures such as `ArrayList<LeMon>` and `ArrayList<Item>` to manage the player's party and inventory.
 
@@ -138,7 +147,7 @@ git clone https://github.com/altheakayelava-debug/LeMon-OOP-Final_Project.git
 cd LeMon-OOP-Final_Project
 ```
 
-**Launch instructions:** The proposal does not specify the required JDK version, dependencies, build tool, or application entry point. Add the verified build and run steps here once those details are confirmed from the source code.
+**Launch instructions:** (to change, dont forget lheo lock in)
 
 ## ‧₊˚ ┊ Project Limitation
 
@@ -161,7 +170,7 @@ The following credits were supplied by the team. Exact track titles and license 
 | Labyrinth Theme | Cleyton Kauffman | [SoundCloud](https://soundcloud.com/cleytonkauffman) |
 | Pause Menu | YannZ | [itch.io](https://yannz41.itch.io) · [Spotify](https://open.spotify.com/intl-it/artist/76CUcHd0t0XViSm9YBbHBw) |
 | Phase 1 | Purple Cat - artist spelling and track title to be confirmed | Source link to be added |
-| Boss Battle - associated character to be confirmed | Credit supplied: cynicmusic.com / pixelsphere.org; exact artist and track title to be confirmed | [Cynic Music](https://cynicmusic.com) · [Pixelsphere](https://pixelsphere.org) |
+| Susie? | Credit supplied: cynicmusic.com / pixelsphere.org; exact artist and track title to be confirmed | [Cynic Music](https://cynicmusic.com) · [Pixelsphere](https://pixelsphere.org) |
 
 **YannZ contact:** yziango@gmail.com
 
