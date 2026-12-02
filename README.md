@@ -6,6 +6,10 @@ Players follow **Susie** as she enters an unknown labyrinth in search of treasur
 
 The project aims to deliver a short adventure that can be completed in a single sitting. It also serves as a practical application of Java and object-oriented programming, bringing together character data, items, exploration, and battle mechanics.
 
+<p align="center">
+  <img src="assets/logo.png" alt="LEMon game logo" width="350">
+</p>
+
 ### Intended Player Activities
 
 - 🗺️ Explore the labyrinth by choosing where you want to go.
