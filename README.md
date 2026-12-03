@@ -308,9 +308,9 @@ java -cp out Main --gui
 
 | Member | GitHub | Responsibilities |
 | --- | --- | --- |
-| Jose Lorenzo L. Aguila | [JoseAguila-Git](https://github.com/JoseAguila-Git) | Lead Developer; Research Paper Editing and Revision |
-| Lheo Anthony S. Gonzales | [Axle713](https://github.com/Axle713) | Project Leader; Assets Creator; Lead Story Writer; Designer; Assistant Developer; Research Paper Editing and Revision |
-| Althea Kaye E. Lava | [altheakayelava-debug](https://github.com/altheakayelava-debug) | Documentation; Story Writer; Assets Creator; Designer; Assistant Developer; Research Paper Editing and Revision |
+| <img src="assets/jose.png" alt="Jose's portrait" width="150"><br>Jose Lorenzo L. Aguila | [JoseAguila-Git](https://github.com/JoseAguila-Git) | Lead Developer; Research Paper Editing and Revision |
+| <img src="assets/lheo.png" alt="Lheo's portrait" width="150"><br>Lheo Anthony S. Gonzales | [Axle713](https://github.com/Axle713) | Project Leader; Assets Creator; Lead Story Writer; Designer; Assistant Developer; Research Paper Editing and Revision |
+| <img src="assets/lava.png" alt="Althea's portrait" width="150"><br>Althea Kaye E. Lava | [altheakayelava-debug](https://github.com/altheakayelava-debug) | Documentation; Story Writer; Assets Creator; Designer; Assistant Developer; Research Paper Editing and Revision |
 
 ## ‧₊˚ ┊ Music Credits
 
