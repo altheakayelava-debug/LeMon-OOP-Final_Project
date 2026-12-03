@@ -42,8 +42,6 @@ The game is designed as a short, single-player adventure and a practical applica
 - **Turn-based battles** — Fight opponents using LEMon and their moves.
 - **Type system** — Use type strengths and weaknesses when choosing attacks.
 - **Party and inventory management** — Manage LEMon, storage, and items.
-- **Puzzles** — Solve challenges involving routes, memory, levers, and locked doors.
-- **Checkpoint saving** — Save progress at designated safe locations and return to a checkpoint.
 
 ## Game Screenshots
 
@@ -105,7 +103,6 @@ To launch the graphical version:
 java -cp out Main --gui
 ```
 
-> **Optional:** [Add instructions for launching the console version, if supported.]
 
 ## Navigation and Controls
 
@@ -169,7 +166,8 @@ The project demonstrates Java programming and object-oriented design through its
 - **Abstraction** — Define common behavior through abstract classes and interfaces.
 - **Collections** — Storage, and inventory.
 - **Exception handling** — Handle invalid actions and runtime errors.
-
+**Phase Loading** — Allows players to start or revisit specific game phases directly from the title screen without a manual save system.
+  
 ### Technologies Used
 
 - Java
@@ -186,9 +184,6 @@ More detailed project documentation can be added here as separate files.
 | [Class Design](docs/CLASS_DESIGN.md) | Main classes, attributes, methods, and relationships. |
 | [OOP Concepts](docs/OOP_CONCEPTS.md) | Explanation of the OOP concepts demonstrated in the project. |
 | [Story Inspiration](docs/STORY_INSPIRATION.md) | Additional information about the game's creative influences. |
-
-> **Team note:** Create these files in the `docs/` folder or update the links to match the documentation files that actually exist. Remove any link that is not being used.
-
 
 
 ## Story Inspiration
@@ -249,7 +244,6 @@ Music credits identify the supplied creators and sources. Team Lemon does not cl
 
 We thank our instructor, **Ms. Fatima Marie P. Agdon, MSCS**, for her guidance and support throughout the project. We also acknowledge the artists and creators whose work contributes to the game's atmosphere, and our teammates for their contributions to development, storytelling, assets, design, and documentation.
 
----
 
 ## Development Tools and Technologies
 
