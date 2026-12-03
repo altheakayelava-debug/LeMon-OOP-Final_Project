@@ -50,15 +50,15 @@ The game is designed as a short, single-player adventure and a practical applica
 
 | Main Menu | Story / Dialogue |
 | --- | --- |
-| **[Add main menu screenshot](assets/screenshots/main-menu.jpg)** | **[Add story/dialogue screenshot](assets/screenshots/story-dialogue.jpg)** |
+| **[Add main menu screenshot](assets/screenshot/main-menu.jpg)** | **[Add story/dialogue screenshot](assets/screenshot/story-dialogue.jpg)** |
 
 | Exploration | Battle |
 | --- | --- |
-| **[Add exploration screenshot](assets/screenshots/exploration.jpg)** | **[Add battle screenshot](assets/screenshots/battle.jpg)** |
+| **[Add exploration screenshot](assets/screenshot/exploration.jpg)** | **[Add battle screenshot](assets/screenshot/battle.jpg)** |
 
 | Inventory |
 | --- | 
-| **[Add inventory screenshot](assets/screenshots/inventory.jpg)** | 
+| **[Add inventory screenshot](assets/screenshot/inventory.jpg)** | 
 
 ## Getting Started
 
