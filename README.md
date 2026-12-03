@@ -45,20 +45,19 @@ The game is designed as a short, single-player adventure and a practical applica
 - **Puzzles** — Solve challenges involving routes, memory, levers, and locked doors.
 - **Checkpoint saving** — Save progress at designated safe locations and return to a checkpoint.
 
-## Screenshots
-
+## Game Screenshots
 
 | Main Menu | Story / Dialogue |
-| --- | --- |
-| **[Add main menu screenshot](assets/screenshot/main-menu.jpg)** | **[Add story/dialogue screenshot](assets/screenshot/story-dialogue.jpg)** |
+| :---: | :---: |
+| ![Main Menu](assets/screenshot/main-menu.jpg) | ![Story Dialogue](assets/screenshot/story-dialogue.jpg) |
 
 | Exploration | Battle |
-| --- | --- |
-| **[Add exploration screenshot](assets/screenshot/exploration.jpg)** | **[Add battle screenshot](assets/screenshot/battle.jpg)** |
+| :---: | :---: |
+| ![Exploration](assets/screenshot/exploration.jpg) | ![Battle](assets/screenshot/battle.jpg) |
 
 | Inventory |
-| --- | 
-| **[Add inventory screenshot](assets/screenshot/inventory.jpg)** | 
+| :---: |
+| ![Inventory](assets/screenshot/inventory.jpg) |
 
 ## Getting Started
 
