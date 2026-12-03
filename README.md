@@ -62,38 +62,140 @@ The project aims to:
 
 ## ‧₊˚ ┊ Game Flow
 
-```text
-Main Menu
-├── New Game
-├── Continue
-├── Options
-└── Quit
+## ‧₊˚ ┊ Game Flow
 
-New Game
+The adventure follows Susie through four phases, with branching choices that lead to different endings.
+
+> **Spoiler Warning:** The flow below reveals major story events, choices, and endings.
+
+<details>
+<summary>View the complete game flow</summary>
+
+### Main Menu — `Main.java`
+
+- Play Phase 1 — The Invitation
+- Play Phase 2 — The First Floor
+- Play both phases — Phases 1 and 2
+- Run the tests
+- Exit
+- Play Phase 3 — The Crossroads
+- Play Phase 4 — The Last Room
+- Play all four phases
+
+### Phase 1: The Invitation — `PhaseOne.java`
+
+Susie is introduced to the Gearson Company, visits Hans’s office, and receives his offer.
+
+```text
+Accept Hans’s offer?
+├── Decline
+│   └── Secret Ending 1 — Decline Hans’s Offer
+│       └── Return to Main Menu
+└── Accept
+    └── Continue to Phase 2
+```
+
+### Phase 2: The First Floor — `PhaseTwo.java`
+
+```text
+Arrive outside the labyrinth
     ↓
-Phase 1: Introduction
-    Story opening, character introductions, and gameplay tutorials
+Mya joins the party
     ↓
-Phase 2: Outside the Labyrinth
-    Labyrinth background and distribution of LEMon
+Receive Lemon Candy and save an entrance checkpoint
     ↓
-Phase 3: First Floor
-    First mandatory battle, lever puzzle, and a locked door
+Enter the first corridor
     ↓
-Phase 4: Second Floor
-    Memory puzzle and a second locked door
+Complete the tutorial battle against a Bat
     ↓
-Phase 5: Third Floor
-    Maze exploration and a mandatory battle
+Discover a locked stone gate with a crown-shaped slot
     ↓
-Phase 6: Final Floor
-    Final battle and discovery of the treasure
+Explore the left path and encounter the Worm and Ghoul
     ↓
-Ending: Leaving the Labyrinth
-    Story conclusion
+Reach the Guardian’s Antechamber checkpoint
+    ↓
+Enter the Guardian’s Chamber
+    ↓
+Throw a stone at the stalactite
+    ↓
+Battle and defeat the Crowned Guardian
+    ↓
+Obtain the Crown and Guardian’s Crumb
+    ↓
+Return to the stone gate and open it using the Crown
+    ↓
+Descend the stairs and meet the strange man
+    ↓
+Hear his warning: “Don’t turn left.”
+    ↓
+Continue to Phase 3
+```
+
+### Phase 3: The Crossroads — `PhaseThree.java`
+
+Susie reaches the second floor and must choose **LEFT** or **RIGHT** at four crossroads.
+
+```text
+Which route was taken?
+├── LEFT → LEFT → LEFT → LEFT
+│   └── Ending 2 — The Yellow King
+│       └── Return to Main Menu
+│
+├── Mixed LEFT and RIGHT choices
+│   └── Discover the labyrinth’s spatial illusion
+│       └── Return to the first crossroad and try again
+│
+└── RIGHT → RIGHT → RIGHT → RIGHT
+    └── Continue to Phase 4
+```
+
+### Phase 4: The Last Room — `PhaseFour.java`
+
+```text
+Open the last gate and enter the room
+    ↓
+Receive a Friendship Cookie
+    ↓
+Heal the party and save a checkpoint
+    ↓
+Approach the huge chest
+    ↓
+Battle and defeat the Mimic
+    ↓
+Obtain the Ancient Scroll and Mimic’s Treasure Potion
+    ↓
+What does Susie do with the scroll?
+├── Leave it
+│   ↓
+│   Leave the labyrinth
+│   ↓
+│   Return to Gearson Company and report
+│   ↓
+│   True Ending
+│
+└── Bring it
+    ↓
+    The gate turns yellow
+    ↓
+    Touch the gate and enter a replica room
+    ↓
+    Encounter the false Susie
+    ↓
+    Battle Susie?
+    ↓
+    Susie is replaced and the King is freed
+    ↓
+    Ending 3 — Susie?
+
     ↓
 Return to Main Menu
+    ↓
+Exit
+    ↓
+Display a closing message and close the program
 ```
+
+</details>
 
 ## ‧₊˚ ┊ Proposed Class Design
 
