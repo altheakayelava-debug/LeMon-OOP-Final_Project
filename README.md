@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.jpg" alt="LEMon game logo" width="320">
+  <img src="assets/logo.jpg" alt="LEMon game logo" width="100%">
 </p>
 
 <h1 align="center">LEMon: Labyrinth Explorers Monsters</h1>
