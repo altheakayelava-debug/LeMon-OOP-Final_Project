@@ -27,7 +27,7 @@ The game is designed as a short, single-player adventure and a practical applica
 | Title | LEMon: Labyrinth Explorers Monsters |
 | Genre | RPG / Visual Novel / Adventure |
 | Programming language | Java |
-| Interface | Java Swing and console |
+| Interface | Java Swing |
 | Gameplay | Single-player |
 | Developer | Team Lemon |
 | Course | OOP 101 — Object-Oriented Programming |
@@ -45,13 +45,21 @@ The game is designed as a short, single-player adventure and a practical applica
 
 ## Game Screenshots
 
-| Main Menu | Story / Dialogue |
-| :---: | :---: |
-| ![Main Menu](assets/screenshot/main-menu.jpg) | ![Story Dialogue](assets/screenshot/story-dialogue.jpg) |
+| Main Menu | 
+| :---: | 
+| ![Main Menu](assets/screenshot/main-menu.jpg) | 
 
-| Exploration | Battle |
-| :---: | :---: |
-| ![Exploration](assets/screenshot/exploration.jpg) | ![Battle](assets/screenshot/battle.jpg) |
+| Story / Dialogue |
+| :---: |
+| ![Story Dialogue](assets/screenshot/story-dialogue.jpg) |
+
+| Exploration | 
+| :---: | 
+| ![Exploration](assets/screenshot/exploration.jpg) |
+
+| Battle |
+| :---: |
+| ![Battle](assets/screenshot/battle.jpg) |
 
 | Inventory |
 | :---: |
@@ -63,7 +71,7 @@ The game is designed as a short, single-player adventure and a practical applica
 
 Before running the game, make sure you have:
 
-- Java Development Kit (JDK) **[insert required version]** or a compatible version.
+- Java Development Kit (JDK) 21 or a compatible version.
 - A terminal or command prompt.
 - The project source files and required assets.
 
@@ -263,3 +271,17 @@ The following tools were utilized throughout the development process to assist w
   <br>
   OOP 101 — Object-Oriented Programming
 </p>
+
+
+<div align="center">
+
+## Thank You for Visiting!
+
+Thank you for taking the time to explore our repository. We hope you enjoyed learning about our project!
+
+<img src="assets/shu.jpg" alt="Shu" width="250">
+
+### And always remember Shu's words.
+### 🌾 Welcome to the Ricefields! 🌾 
+
+</div>
