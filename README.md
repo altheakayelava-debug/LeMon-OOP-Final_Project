@@ -236,7 +236,6 @@ The following credits were supplied by the team. Confirm the exact track titles,
 | Phase 1 | Purple Cat | [Opengameart](https://opengameart.org/)  |
 | Susie? |cynicmusic.com / pixelsphere.org  | [Cynic Music](https://cynicmusic.com) · [Pixelsphere](https://pixelsphere.org) |
 
-**YannZ contact supplied by the team:** yziango@gmail.com
 
 Music credits identify the supplied creators and sources. Team Lemon does not claim ownership of credited music. Credit information alone does not grant permission to reuse a track; follow the applicable license or obtain permission where required.
 
