@@ -197,15 +197,47 @@ Display a closing message and close the program
 
 ## ‧₊˚ ┊ Proposed Class Design
 
-The proposal identifies the following core classes. Names and methods below describe the intended design rather than a verified source directory.
+The following classes describe the design implemented in the LeMon Java source code. The table lists selected attributes and methods.
 
 | Class | Purpose | Main Attributes | Main Methods |
 | --- | --- | --- | --- |
-| `Player` | Represents the player character and their resources. | `name`, `party`, `bag` | `move()`, `useItem()`, `viewLEMon()` |
-| `LeMon` | Represents a monster and its combat data. | `HP`, `name`, `type`, `moves` | `attack()`, `takeDamage()` |
-| `Item` | Provides the parent class for usable items. | `name`, `description` | `use()` |
-| `Battle` | Manages combat turns and determines the winner. | `playerLEMon`, `opponentLeMon`, `turn` | `startBattle()`, `executeTurn()`, `checkWinner()` |
+| `Player` | Represents Susie and manages her party, storage, inventory, location, and checkpoint. | `name`, `party`, `storage`, `bag`, `location`, `lastCheckpoint` | `addLeMon()`, `swapWithStorage()`, `addItem()`, `useItem()`, `viewLeMon()`, `viewBag()`, `move()`, `reachCheckpoint()`, `returnToCheckpoint()` |
+| `LeMon` | Represents a monster and manages its combat information. | `name`, `type`, `maxHp`, `hp`, `speed`, `attackBoost`, `moves` | `attack()`, `takeDamage()`, `heal()`, `isFainted()`, `addMove()`, `getMove()`, `isFasterThan()`, `copy()` |
+| `Battle` | Manages combat actions, turn order, enemy responses, and battle results. | `player`, `playerLeMon`, `opponentLeMon`, `reward`, `turn`, `state`, `mustSwitch` | `startBattle()`, `useMove()`, `useItem()`, `switchLeMon()`, `executeTurn()`, `checkWinner()`, `isOver()` |
+| `Move` | Represents an attack and calculates damage using power, type effectiveness, and attack boost. | `name`, `type`, `power` | `use()`, `getName()`, `getType()`, `getPower()` |
+| `HealMove` | Extends `Move` to heal the user instead of damaging the opponent. | Uses inherited move information. | Overrides `use()` |
+| `Item` *(abstract)* | Defines shared item information and the contract for using an item. | `name`, `description` | Abstract `use()`, `canUseOn()`, `getName()`, `getDescription()` |
+| `HealingItem` | Extends `Item` to restore HP to an injured, non-fainted LeMon. | `healAmount` | Overrides `use()` and `canUseOn()` |
+| `ReviveItem` | Extends `Item` to revive a fainted LeMon. | `fraction` | Overrides `use()` and `canUseOn()` |
+| `BattleItem` | Extends `Item` to change a LeMon's attack multiplier. | `multiplier` | Overrides `use()` |
+| `KeyItem` | Extends `Item` to represent story keys, including the Crown and Ancient Scroll. | `doorId` | Overrides `use()` and `canUseOn()`; provides `getDoorId()` |
+| `Items` | Provides named healing-item factories and inventory helpers. | Item-name constants, healing constants, `NAMES`, `HEALS` | `lemonCandy()`, `lemonTea()`, `create()`, `bagIndex()`, `owns()`, `bagLabels()` |
+| `Checkpoint` | Stores a snapshot of the player's location, party, storage, and inventory. | `location`, `party`, `storage`, `bag` | `getLocation()`, `getParty()`, `getStorage()`, `getBag()` |
+| `Main` | Starts the application and controls the main-menu loop. | No instance attributes. | `main()` |
+| `PhaseOne` | Presents the invitation story and Hans's offer. | No instance attributes. | `play()` |
+| `PhaseTwo` | Handles first-floor exploration, encounters, and the Guardian battle. | No instance attributes. | `play()` |
+| `PhaseThree` | Handles crossroads choices and determines whether the story continues to Phase 4. | No instance attributes. | `play()` |
+| `PhaseFour` | Handles the last room, Mimic battle, scroll decision, and final endings. | No instance attributes. | `play()` |
 
+### Presentation Interface
+
+| Type | Purpose | Selected Methods |
+| --- | --- | --- |
+| `View` *(interface)* | Defines common input and display operations. | `readLine()`, `choose()`, `mainMenu()`, `narrate()`, `say()`, `message()`, `close()` |
+| `ConsoleView` | Implements `View` for console interaction. | Implements the input and display operations defined by `View`. |
+| `SwingView` | Implements `View` for the Swing graphical interface. | Implements the input and display operations defined by `View`. |
+| `Console` | Delegates story input and output to the selected `View`. | `enableGui()`, `useConsole()`, `choose()`, `narrate()`, `say()`, `message()` |
+
+### Supporting Types
+
+| Type | Purpose |
+| --- | --- |
+| `BattlePanel` | Displays the graphical battle interface. |
+| `StoryPanel` | Displays graphical story scenes and dialogue. |
+| `Assets` | Supports loading game assets. |
+| `Type` *(enum)* | Defines combat types and calculates effectiveness through `multiplierAgainst()`. |
+| `InvalidMoveException` | Extends `Exception` to report invalid move selections and item-use requests. |
+| `Tests` | Provides built-in tests through `runAll()`. |
 ## ‧₊˚ ┊ Object-Oriented Programming Concepts
 
 ### 📦 Classes and Objects
