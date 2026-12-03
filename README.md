@@ -62,8 +62,6 @@ The project aims to:
 
 ## ‧₊˚ ┊ Game Flow
 
-## ‧₊˚ ┊ Game Flow
-
 The adventure follows Susie through four phases, with branching choices that lead to different endings.
 
 > **Spoiler Warning:** The flow below reveals major story events, choices, and endings.
