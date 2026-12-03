@@ -151,7 +151,22 @@ git clone https://github.com/altheakayelava-debug/LeMon-OOP-Final_Project.git
 cd LeMon-OOP-Final_Project
 ```
 
-**Launch instructions:** (to change, dont forget lheo lock in)
+**Launch instructions:** 
+### Compile and Run
+
+Open a terminal in the project's source folder, where the `.java` files are located.
+
+Compile the Java source files using UTF-8 encoding:
+
+```bash
+javac -encoding UTF-8 -d out *.java
+```
+
+Launch the game in graphical mode:
+
+```bash
+java -cp out Main --gui
+```
 
 ## ‧₊˚ ┊ Project Limitation
 
