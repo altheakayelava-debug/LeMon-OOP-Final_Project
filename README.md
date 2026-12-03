@@ -240,6 +240,10 @@ The following credits were supplied by the team. Confirm the exact track titles,
 
 Music credits identify the supplied creators and sources. Team Lemon does not claim ownership of credited music. Credit information alone does not grant permission to reuse a track; follow the applicable license or obtain permission where required.
 
+*Additional Credit Notice:* Some music used in the game was obtained from [OpenGameArt](https://opengameart.org/), a platform where creators share their work, including music available for free use under specified terms. Some creators do not wish to receive individual attribution. We respect their preferences and acknowledge the platform as one of our music sources. All music remains subject to its respective licensing terms and usage conditions.
+
+*Licensing Notice:* Not all music available on OpenGameArt is free to use without restrictions. Individual tracks may have different licenses, attribution requirements, and usage conditions. Users should check the applicable license for each track before reusing or redistributing it.
+
 ## Acknowledgments
 
 We thank our instructor, **Ms. Fatima Marie P. Agdon, MSCS**, for her guidance and support throughout the project. We also acknowledge the artists and creators whose work contributes to the game's atmosphere, and our teammates for their contributions to development, storytelling, assets, design, and documentation.
