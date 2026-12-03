@@ -208,7 +208,7 @@ This section acknowledges creative inspiration; it does not imply ownership of t
   <br>
   <a href="https://github.com/JoseAguila-Git">JoseAguila-Git</a>
   <br>
-  Lead Developer; Research Paper Editing and Revision
+  Lead Developer
 </p>
 
 <p align="center">
@@ -218,7 +218,7 @@ This section acknowledges creative inspiration; it does not imply ownership of t
   <br>
   <a href="https://github.com/Axle713">Axle713</a>
   <br>
-  Project Leader; Assets Creator; Lead Story Writer; Designer; Assistant Developer; Research Paper Editing and Revision
+  Project Leader; Lead Story Writer; Designer
 </p>
 
 <p align="center">
@@ -228,7 +228,7 @@ This section acknowledges creative inspiration; it does not imply ownership of t
   <br>
   <a href="https://github.com/altheakayelava-debug">altheakayelava-debug</a>
   <br>
-  Documentation; Story Writer; Assets Creator; Designer; Assistant Developer; Research Paper Editing and Revision
+  Story Writer; Assets Creator; Designer; Debugger
 </p>
 
 ## Music Credits
@@ -248,6 +248,16 @@ Music credits identify the supplied creators and sources. Team Lemon does not cl
 ## Acknowledgments
 
 We thank our instructor, **Ms. Fatima Marie P. Agdon, MSCS**, for her guidance and support throughout the project. We also acknowledge the artists and creators whose work contributes to the game's atmosphere, and our teammates for their contributions to development, storytelling, assets, design, and documentation.
+
+---
+
+## Development Tools and Technologies
+
+The following tools were utilized throughout the development process to assist with implementation, coding, research, and documentation.
+
+- **Codex** – AI-assisted software development and code implementation.
+- **OpenCode** – AI-assisted coding and development workflow.
+- **ChatGPT** – AI-assisted research, documentation, brainstorming, and development support.
 
 ---
 
