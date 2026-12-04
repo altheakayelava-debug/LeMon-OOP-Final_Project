@@ -41,7 +41,7 @@ The game is designed as a short, single-player adventure and a practical applica
 - **Interactive dialogue** — Make choices during selected conversations.
 - **Turn-based battles** — Fight opponents using LEMon and their moves.
 - **Type system** — Use type strengths and weaknesses when choosing attacks.
-- **Party and inventory management** — Manage LEMon, storage, and items.
+- **Inventory management** — Manage Storage, and items.
 
 ## Game Screenshots
 
